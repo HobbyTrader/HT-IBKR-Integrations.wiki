@@ -1,4 +1,4 @@
-[Introduction](https://github.com/HobbyTrader/HT-IBKR-Integrations/wiki)  
+[Home](https://github.com/HobbyTrader/HT-IBKR-Integrations/wiki)  
 [Setup](https://github.com/HobbyTrader/HT-IBKR-Integrations/wiki/Setup)  
-[Testing]()  
+[Testing](https://github.com/HobbyTrader/HT-IBKR-Integrations/wiki/Testing)  
  
