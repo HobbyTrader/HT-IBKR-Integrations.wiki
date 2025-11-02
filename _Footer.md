@@ -1,1 +1,0 @@
-testing footer - back to [screeners](https://github.com/HobbyTrader/HT-IBKR-Integrations/wiki/IBKR-%E2%80%90-Screeners) page  
