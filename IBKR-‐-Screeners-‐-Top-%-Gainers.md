@@ -228,3 +228,7 @@ if __name__ == "__main__":
     else:
         print("No data received from screener")
 ```
+
+---
+---
+Back to [screeners page](https://github.com/HobbyTrader/HT-IBKR-Integrations/wiki/IBKR-%E2%80%90-Screeners)
